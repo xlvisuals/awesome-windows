@@ -71,6 +71,7 @@ A curated list of free everyday software tools for Windows (files, documents, ph
 ## Popular free/open-source utilities
 
 - [7Zip](https://7-zip.org/download.html) – free and open-source file archiver.
+- [ALink RDP](https://alinkgram.com/rdp/) - Free proprietary portable Windows 10/11 x64 remote desktop client with tabbed sessions and saved connection profiles.
 
 - [Proton Pass](https://proton.me/pass), [KeePassXC](https://keepassxc.org/), or [Password Safe](https://www.pwsafe.org/) – the most secure password managers. KeePassXC and Password Safe are offline and free, Proton pass is online and requires a subscription for the free tier.
 
