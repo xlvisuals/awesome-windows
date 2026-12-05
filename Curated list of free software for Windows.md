@@ -232,6 +232,8 @@ A curated list of free everyday software tools for Windows (files, documents, ph
 
 - [HxD](https://mh-nexus.de/en/hxd/) – Hex file + disk Editor, free.
 
+- [ImageX Media Suite](https://profilehub-app.github.io/imagex/) – freeware for Windows that brings local photo and video folders together with updates from supported profiles in a timeline and lets you browse the library from a phone on the same Wi-Fi.
+
 - [ImgBurn](https://www.imgburn.com/) – free tool to read and write a wide range of image file formats – including BIN, CUE, DI, DVD, GI, IMG, ISO, MDS, NRG and PDI.
 
 - [InfraRecorder](http://infrarecorder.org/) or [CDBurnerXP](https://www.cdburnerxp.se/) – free CD/DVD burning solution.
