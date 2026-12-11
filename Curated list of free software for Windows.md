@@ -296,6 +296,8 @@ A curated list of free everyday software tools for Windows (files, documents, ph
 
 - [Lazarus](https://www.lazarus-ide.org/) – free and open-source Delphi/Pascal. Could also use [Borland Delphi 7](https://winworldpc.com/product/delphi/70) for hobby projects.
 
+- [Ledge](https://github.com/mansory66/ledge) – free and open-source interactive 3D iPhone and iPad mirroring and mouse/keyboard control widget for Windows.
+
 - [LegacyUpdate](https://legacyupdate.net/) – download and install Windows updates for Windows 2000 to 11, including Server. 
 
   - [Windows Update Restored](https://www.windowsupdaterestored.com/) – the same for Windows 95, NT, 98, ME, 2000 up to SP2.
