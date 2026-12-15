@@ -406,6 +406,8 @@ A curated list of free everyday software tools for Windows (files, documents, ph
 
 - [WinDirStat](https://windirstat.net/download.html) – free and open-source graphical disk usage analyzer.
 
+- [Windows Setup Doctor](https://github.com/uniqueopensource/windowssetupdoctor) – free, open-source diagnostics for Python, pip, Node.js, npm, and PATH on Windows. Reports mismatches without changing system settings.
+
 - [Winget](https://github.com/paulerrr/Winget-on-Windows-11-IoT) – a package manager that simplifies app installation and updating via the command line.
 
 - [WinImage](http://winimage.com/download.htm) – a disk utility to manage disk images, including floppy disks – create, edit, write, extract files etc.
