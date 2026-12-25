@@ -358,6 +358,8 @@ A curated list of free everyday software tools for Windows (files, documents, ph
 
 - [Rufus](https://rufus.ie/en/) and [Balena Etcher](https://etcher.balena.io/) – free utilities to create bootable USB flash drives.
 
+- [SessionCTRL](https://sessionctrl.pages.dev/) – Offline-first Windows workspace for RDP, SSH, SFTP/SCP and PowerShell sessions, with built-in network and Windows admin tools and an encrypted local password vault.
+
 - [Snappy Driver Installer Origin](https://www.glenn.delahoy.com/snappy-driver-installer-origin/) – free and open-source tool to install and update windows device drivers, with a 40+GB driver archive. Supports Windows XP to Windows 11.
 
 - [Sniffnet](https://sniffnet.net/) or [Wireshark](https://www.wireshark.org/) - free and open-source network traffic monitor.
