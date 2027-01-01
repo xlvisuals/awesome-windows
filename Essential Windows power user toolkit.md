@@ -134,6 +134,8 @@ A curated directory of lightweight, open-source, and utility-driven applications
 
 ## Productivity & documents
 
+- **[NotchNook Windows](https://notchnook.win/):** A Windows 10 and 11 desktop utility by [lo.cafe](https://lo.cafe/) that puts media controls, a file tray, notes and timers at the top of the screen. Paid, with a 48-hour free trial.
+
 - **7-Zip:** The premier open-source archival tool, delivering vast efficiency over stock Windows zip integration and unparalleled compression ratios through its native `.7z` format. [https://7-zip.org/](https://7-zip.org/)
 
 - **Git:** Git is not only the premiere source code management system, it also provides a robust collection of essential GNU/Linux command-line utilities (compiled to run natively on Windows) such as bash, rsync, ssh, tar, grep, sed, awk, diff, curl, wget and many more. [https://git-scm.com/](https://git-scm.com/)
